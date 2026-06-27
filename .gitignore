@@ -1,0 +1,30 @@
+# Local Node installation
+.node/
+.node_temp/
+
+# Node dependencies
+node_modules/
+dist/
+build/
+
+# Next.js build output
+.next/
+out/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs and scratch
+logs/
+scratch/
+agente-delivery/logs/*
+!agente-delivery/logs/bootstrap_report.md
+agente-delivery/scratch/

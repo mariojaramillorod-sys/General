@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Write(/Users/jaime.guevara/Documents/proyectos/Agente delivery manager/*)"
+    ]
+  }
+}
